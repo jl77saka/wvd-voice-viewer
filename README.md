@@ -6,10 +6,11 @@
 
 ## 下载与使用
 
-1. 到 **Releases** 页面下载同一版本的两个文件：`wvd_voice.zip` 和 `wvd_voice.z01`（分卷压缩包，两个都要，放在同一文件夹）。
+1. 到 **Releases** 页面下载同一版本的两个分卷：`wvd_voice.zip` 和 `wvd_voice.z01`（两个都要，放在同一文件夹）。
 2. 用 7-Zip / Bandizip / WinRAR 解压 `wvd_voice.zip`（会自动读取 `.z01`，不用单独解压它），得到 `wvd_voice\` 文件夹。
-3. **Windows**：双击 `wvd_voice\启动语音查看器.bat`（需要 Python 3；会用标准库起一个 `127.0.0.1:8765` 的本地服务并自动打开浏览器）。
-   **macOS**：双击 `wvd_voice\启动语音查看器.command`。
+3. Windows 用户再下载 Release 里的 **`wvd_voice_viewer.exe`**（约 9.7 MB，独立版启动器，**不需要装 Python**），放进解压后的 `wvd_voice\` 文件夹里（和 `viewer` 同级），双击它即可：会起一个 `127.0.0.1:8765` 的本地服务并自动打开浏览器（端口被占时自动换下一个）。
+4. **macOS**：双击 `wvd_voice\启动语音查看器.command`（需要 Python 3）。
+   装了 Python 3 的 Windows 用户也可以直接双击 `wvd_voice\启动语音查看器.bat`（找不到 Python 会显示提示并停住）。
    也可以手动：`python viewer/serve.py 8765` → 打开 <http://127.0.0.1:8765/viewer/>。
    直接双击 `viewer/index.html` 不行（要读 `data.json`，必须走 http）。
 
